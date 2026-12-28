@@ -201,7 +201,7 @@ Los iconos están en el bloque de símbolos SVG al inicio de `index.html`.
 Después de los próximos capítulos está la sección `CUPÓN DE REGALO`: un
 ticket con talón («Escapada para dos») cuyo título es **«Válido para una
 escapada»**, con los datos «Para: Michelle», «De parte de: Jhonjairo» y
-«Válido hasta: Siempre».
+«Válido para: 1 escapada».
 
 - Al tocar **«Canjear cupón»** se estampa «¡Canjeado!» sobre el ticket, cae
   confeti y aparece el mensaje «¡Cupón canjeado! Ahora solo falta que elijas
