@@ -291,8 +291,8 @@ igual que en la opción A.
   desplazando normal; si algún día quieres volver a mostrar la barra, borra
   esas tres reglas. La barra fina de arriba (`.progreso`) indica el avance de
   la lectura.
-- **Texto de la portada:** «Para ti», «Toca el sobre para abrir tu carta»,
-  «Con música · sube el volumen» están en `index.html`, dentro de `#portada`.
+- **Texto de la portada:** «Para Michelle» y «Toca el sobre para abrir tu
+  carta» están en `index.html`, dentro de `#portada`.
 - **Hero:** «Hoy es tu día», «Feliz cumpleaños», la frase y «Desliza» están en
   `index.html`, sección `HERO`.
 - **Duración de la animación del sobre:** tiempos en `js/app.js`

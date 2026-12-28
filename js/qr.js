@@ -6,19 +6,16 @@
 
   var cfg = Object.assign({
     nombre: '',
-    firma: 'Tu nombre',
-    urlPublica: ''
+    firma: 'Tu nombre'
   }, window.CARTA_CONFIG || {});
 
   function $(sel) { return document.querySelector(sel); }
 
   var nombre = String(cfg.nombre || '').trim();
   var firma = String(cfg.firma || '').trim() || 'Tu nombre';
-  var url = String(cfg.urlPublica || '').trim();
 
   $('#qrPara').textContent = nombre ? 'Para ' + nombre : 'Para ti';
   $('#qrFirma').textContent = firma;
-  if (url) $('#qrUrl').textContent = url.replace(/^https?:\/\//i, '').replace(/\/+$/, '');
   document.title = nombre ? 'Tarjeta con QR · Para ' + nombre : 'Tarjeta con QR · Para imprimir';
 
   var btn = $('#btnImprimir');

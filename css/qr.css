@@ -150,17 +150,9 @@ body{
   line-height: 1.32;
   color: var(--cacao-suave);
 }
-.t-url{
-  margin: 1.6mm 0 0;
-  font: 500 6.6pt/1.4 'Jost', sans-serif;
-  letter-spacing: .08em;
-  color: var(--terra);
-  word-break: break-all;
-}
-
 .t-adorno{
   display: flex; align-items: center; justify-content: center; gap: 2.6mm;
-  margin-top: 3.4mm;
+  margin-top: 4.6mm;
   color: var(--terra);
 }
 .t-adorno span{ width: 12mm; height: .3mm; background: linear-gradient(90deg, transparent, currentColor); }

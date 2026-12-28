@@ -296,15 +296,6 @@ html:not(.js) .portada{ display: none !important; }
   text-transform: uppercase;
   color: var(--cacao);
 }
-.portada-nota{
-  display: inline-flex; align-items: center; gap: 7px;
-  margin: 10px 0 0;
-  font: 400 .76rem/1.5 'Jost', sans-serif;
-  letter-spacing: .06em;
-  color: var(--cacao-suave);
-}
-.portada-nota svg{ width: 14px; height: 14px; color: var(--terra); }
-
 @media (max-height: 590px){
   .portada{ overflow-y: auto; }
   .sobre-flotante{ width: min(250px, 58vw); }
