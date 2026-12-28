@@ -2,3 +2,7 @@
 .tmp/
 assets/fotos/_respaldo/
 *.log
+
+# Caché de Python
+__pycache__/
+*.pyc
