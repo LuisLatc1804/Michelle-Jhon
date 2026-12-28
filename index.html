@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6eee3">
+  <title>Feliz cumpleaños · Una carta para ti</title>
+  <meta name="description"
+    content="Una carta digital hecha con todo mi amor para celebrar tu cumpleaños. Ábrela con calma y con el volumen encendido.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Feliz cumpleaños · Una carta para ti">
+  <meta property="og:description" content="Ábrela con calma y con el volumen encendido.">
+  <meta property="og:type" content="website">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c2603f' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>
+    /* Marca que JS está activo (para animaciones) y si se entra directo con ?abierta=1 o ?still=1 */
+    document.documentElement.classList.add('js');
+    if (/[?&](abierta|still)(=|[&#]|$)/.test(location.search)) document.documentElement.classList.add('abierta-inicial');
+  </script>
+</head>
+
+<body class="bloqueado">
+
+  <!-- ===================== ICONOS REUTILIZABLES ===================== -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-corazon" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+    </symbol>
+    <symbol id="i-nota" viewBox="0 0 24 24">
+      <path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round" />
+      <circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+      <circle cx="18" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+    </symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </symbol>
+    <symbol id="i-izq" viewBox="0 0 24 24">
+      <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-der" viewBox="0 0 24 24">
+      <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-viaje" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21.5 2.5L2.5 10.3l6.9 2.6 2.7 6.9 9.4-17.3z" />
+        <path d="M9.4 12.9l5.8-5.2" />
+      </g>
+    </symbol>
+    <symbol id="i-hogar" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 11.2L12 3.8l9 7.4" />
+        <path d="M5.4 9.6V20h13.2V9.6" />
+        <path d="M9.8 20v-5.2h4.4V20" />
+      </g>
+    </symbol>
+    <symbol id="i-negocio" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 9.5L5.3 4h13.4L20 9.5" />
+        <path d="M4 9.5h16" />
+        <path d="M4.6 9.5V20h14.8V9.5" />
+        <path d="M4 9.5a2 2 0 0 0 4 0a2 2 0 0 0 4 0a2 2 0 0 0 4 0a2 2 0 0 0 4 0" />
+        <path d="M10 20v-4.6h4V20" />
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ===================== PORTADA: SOBRE QUE SE ABRE ===================== -->
+  <div class="portada" id="portada" role="dialog" aria-modal="true" aria-label="Abrir tu carta">
+    <div class="portada-fondo" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="portada-centro">
+      <p class="portada-para" id="portadaPara">Para ti</p>
+
+      <div class="sobre-flotante">
+        <button class="sobre" id="btnAbrir" type="button" aria-label="Abrir la carta">
+          <span class="sobre-atras" aria-hidden="true"></span>
+
+          <span class="sobre-carta" aria-hidden="true">
+            <span class="sobre-carta-para" data-para>Para ti</span>
+            <span class="sobre-carta-linea"></span>
+            <span class="sobre-carta-linea corta"></span>
+            <svg class="sobre-carta-corazon">
+              <use href="#i-corazon" />
+            </svg>
+          </span>
+
+          <span class="sobre-frente" aria-hidden="true">
+            <span class="dobla dobla-izq"></span>
+            <span class="dobla dobla-der"></span>
+            <span class="dobla dobla-abajo"></span>
+          </span>
+
+          <span class="sobre-solapa" aria-hidden="true"></span>
+
+          <span class="sello" aria-hidden="true">
+            <svg>
+              <use href="#i-corazon" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <p class="portada-texto">Toca el sobre para abrir tu carta</p>
+      <p class="portada-nota">
+        <svg aria-hidden="true">
+          <use href="#i-nota" />
+        </svg>
+        Con música · sube el volumen
+      </p>
+    </div>
+  </div>
+
+  <!-- ===================== BARRA SUPERIOR ===================== -->
+  <div class="progreso" id="progreso" aria-hidden="true"></div>
+
+  <header class="barra" id="barra">
+    <a class="barra-marca" href="#inicio" aria-label="Volver al inicio" data-para>Para ti</a>
+    <button class="btn-musica" id="btnMusica" type="button" aria-label="Activar la música" aria-pressed="false"
+      title="Música">
+      <svg class="icono-nota" aria-hidden="true">
+        <use href="#i-nota" />
+      </svg>
+      <span class="ecualizador" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </header>
+
+  <!-- ===================== CONTENIDO ===================== -->
+  <main id="contenido">
+
+    <a class="saltar" href="#carta">Ir a la carta</a>
+
+    <!-- ---------- HERO ---------- -->
+    <section class="hero" id="inicio">
+      <!-- Pastel interactivo: toca para soplar las velas (y otra vez para volver a encenderlas) -->
+      <div class="hero-pastel hero-anim" style="--d:.05s">
+        <button class="hero-icono" id="btnVelas" type="button" aria-label="Soplar las velas del pastel"
+          aria-pressed="false" title="Toca para soplar las velas">
+          <svg class="pastel-svg" viewBox="0 0 48 48" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 30h24v8a2.5 2.5 0 0 1-2.5 2.5h-19A2.5 2.5 0 0 1 12 38z" />
+              <path d="M12 31c1.6 1.6 3.2 1.6 4.8 0s3.2-1.6 4.8 0 3.2 1.6 4.8 0 3.2-1.6 4.8 0 3.2 1.6 4.8 0" />
+              <path d="M24 30v-8" />
+              <path d="M24 30V21" />
+              <path d="M7.5 41h33" />
+              <path d="M11.5 17.5h3M13 16v3M33.5 17.5h3M35 16v3" />
+            </g>
+            <path class="llama" fill="currentColor" d="M24 21.6c-2.1-2-1.4-4.3 0-6.1 1.4 1.8 2.1 4.1 0 6.1z" />
+          </svg>
+          <span class="humo" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="estallido" aria-hidden="true"></span>
+        </button>
+        <span class="hero-pista" id="pistaVelas" aria-live="polite">Sopla las velas</span>
+      </div>
+      <p class="sobretitulo hero-anim" style="--d:.15s">Hoy es tu día</p>
+      <h1 class="hero-titulo hero-anim" style="--d:.25s">Feliz <em>cumpleaños</em></h1>
+      <div class="ornamento hero-anim" style="--d:.35s" aria-hidden="true">
+        <span></span><svg>
+          <use href="#i-corazon" />
+        </svg><span></span>
+      </div>
+      <p class="hero-frase hero-anim" style="--d:.45s">Que este año te traiga todo lo bonito que tú sabes dar.</p>
+      <a class="hero-baja hero-anim" style="--d:.6s" href="#carta">
+        <span>Desliza</span>
+        <svg aria-hidden="true">
+          <use href="#i-flecha" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- ---------- CARTA (foto de encabezado + escrito) ---------- -->
+    <section class="seccion carta-seccion" id="carta">
+      <article class="hoja revelar">
+        <span class="hoja-cinta" aria-hidden="true"></span>
+
+        <!-- Foto de encabezado: reemplaza assets/fotos/encabezado.jpg (vertical, 3:4) y cambia el alt -->
+        <figure class="hoja-foto">
+          <img src="assets/fotos/encabezado.jpg" alt="Nosotros junto al árbol de Navidad" width="1200" height="1600">
+        </figure>
+
+        <div class="hoja-cuerpo">
+          <p class="hoja-fecha">Con todo mi amor <span class="emojis">🖐🏻❤️🖐🏻🌤️</span></p>
+          <h2 class="hoja-saludo">Para mi negra Hermosa</h2>
+
+          <p class="hoja-texto">Hoy es tu cumpleaños y quería regalarte algo que no se pudiera envolver: unas palabras
+            que puedas volver a leer cuando quieras.</p>
+
+          <p class="hoja-texto">Gracias por ser esa persona que llena de luz los días normales. Por tu risa fácil, por
+            tu forma de cuidar, por quedarte conmigo incluso cuando todo pesa. Contigo hasta lo cotidiano se vuelve mi
+            momento favorito del día, gracias por llegar a mi vida y demostrarme que no soy difícil de amar.</p>
+
+          <p class="hoja-texto">Admiro tantas cosas de ti que la lista nunca termina: tu fortaleza, carisma y las ganas
+            que le pones a todo lo que haces. Ojalá hoy, al mirarte al espejo, te veas como yo te veo: que veas esa gran
+            mujer hermosa y maravillosa que yo veo y me enamoro cada día más.</p>
+
+          <p class="hoja-texto">Que este nuevo año de vida te traiga todo lo que mereces: paz, salud, risas, sueños
+            cumplidos y muchos momentos que valga la pena guardar. Y ojalá yo pueda estar ahí para vivirlos contigo
+            (obvio si verdad 🫠), porque tú y yo para siempre ❣️.</p>
+
+          <p class="hoja-texto">Feliz cumpleaños, mi amor. Gracias por existir.</p>
+
+          <div class="hoja-firma">
+            <span class="hoja-sello" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <div class="hoja-firma-texto">
+              <p class="firma-texto">Con todo mi amor,</p>
+              <p class="firma-nombre" data-firma>Jhonjairo</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ---------- GALERÍA ---------- -->
+    <section class="seccion" id="galeria">
+      <header class="seccion-cabecera revelar">
+        <p class="sobretitulo">Recuerdos</p>
+        <h2 class="seccion-titulo">Momentos <em>nuestros</em></h2>
+        <p class="seccion-sub">Toca una foto para verla en grande</p>
+      </header>
+
+      <!-- Reemplaza assets/fotos/foto1.jpg … foto6.jpg por tus fotos (mismo nombre) y cambia los pies de foto -->
+      <div class="galeria" id="galeriaFotos">
+        <button class="polaroid revelar" type="button" data-retraso="0"
+          aria-label="Ampliar foto: Nuestro paseo en lancha">
+          <span class="polaroid-foto"><img src="assets/fotos/foto1.jpg" alt="Nuestro paseo en lancha" width="900"
+              height="1125" loading="lazy"></span>
+          <span class="polaroid-pie">Nuestro paseo en lancha</span>
+        </button>
+        <button class="polaroid revelar" type="button" data-retraso="90"
+          aria-label="Ampliar foto: Un beso entre la niebla">
+          <span class="polaroid-foto"><img src="assets/fotos/foto2.jpg" alt="Un beso entre la niebla" width="900"
+              height="1125" loading="lazy"></span>
+          <span class="polaroid-pie">Un beso entre la niebla</span>
+        </button>
+        <button class="polaroid revelar" type="button" data-retraso="180" aria-label="Ampliar foto: Sol, arena y tú">
+          <span class="polaroid-foto"><img src="assets/fotos/foto3.jpg" alt="Sol, arena y tú" width="900" height="1125"
+              loading="lazy"></span>
+          <span class="polaroid-pie">Sol, arena y tú</span>
+        </button>
+        <button class="polaroid revelar" type="button" data-retraso="270" aria-label="Ampliar foto: Tarde de compras">
+          <span class="polaroid-foto"><img src="assets/fotos/foto4.jpg" alt="Tarde de compras" width="900" height="1125"
+              loading="lazy"></span>
+          <span class="polaroid-pie">Tarde de compras</span>
+        </button>
+        <button class="polaroid revelar" type="button" data-retraso="360"
+          aria-label="Ampliar foto: Escapada entre montañas">
+          <span class="polaroid-foto"><img src="assets/fotos/foto5.jpg" alt="Escapada entre montañas" width="900"
+              height="1125" loading="lazy"></span>
+          <span class="polaroid-pie">Escapada entre montañas</span>
+        </button>
+        <button class="polaroid revelar" type="button" data-retraso="450" aria-label="Ampliar foto: De camino a casa">
+          <span class="polaroid-foto"><img src="assets/fotos/foto6.jpg" alt="De camino a casa" width="900" height="1125"
+              loading="lazy"></span>
+          <span class="polaroid-pie">De camino a casa</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ---------- LÍNEA DEL TIEMPO ---------- -->
+    <section class="seccion historia" id="historia">
+      <header class="seccion-cabecera revelar">
+        <p class="sobretitulo">Nuestra historia</p>
+        <h2 class="seccion-titulo">Lo que hemos <em>vivido</em></h2>
+      </header>
+
+      <!-- Edita, agrega o quita "linea-item" con tus propios momentos -->
+      <ol class="linea">
+        <li class="linea-item revelar">
+          <span class="linea-punto" aria-hidden="true">01</span>
+          <h3 class="linea-titulo">El día en que te conocí</h3>
+          <p class="linea-texto">Sin saberlo, ese día empezó lo mejor que me ha pasado.</p>
+        </li>
+        <li class="linea-item revelar" data-retraso="80">
+          <span class="linea-punto" aria-hidden="true">02</span>
+          <h3 class="linea-titulo">Nuestra primera cita</h3>
+          <p class="linea-texto">Las horas pasaron volando y ya quería volver a verte.</p>
+        </li>
+        <li class="linea-item revelar" data-retraso="80">
+          <span class="linea-punto" aria-hidden="true">03</span>
+          <h3 class="linea-titulo">El primer «te amo»</h3>
+          <p class="linea-texto">Lo dije bajito, pero lo sentía enorme.</p>
+        </li>
+        <li class="linea-item revelar" data-retraso="80">
+          <span class="linea-punto" aria-hidden="true">04</span>
+          <h3 class="linea-titulo">Nuestras aventuras</h3>
+          <p class="linea-texto">Contigo hasta perdernos vale la pena.</p>
+        </li>
+        <li class="linea-item revelar" data-retraso="80">
+          <span class="linea-punto linea-punto-final" aria-hidden="true"><svg>
+              <use href="#i-corazon" />
+            </svg></span>
+          <h3 class="linea-titulo">Hoy, tu cumpleaños</h3>
+          <p class="linea-texto">Un día para celebrar todo lo que eres.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ---------- RAZONES ---------- -->
+    <section class="seccion razones-seccion" id="razones">
+      <header class="seccion-cabecera revelar">
+        <p class="sobretitulo">Cosas que amo de ti</p>
+        <h2 class="seccion-titulo">Razones <em>infinitas</em></h2>
+        <p class="seccion-sub">Toca cada tarjeta para descubrir una</p>
+      </header>
+
+      <!-- Cada .razon es una tarjeta que se voltea al tocarla: edita el título y el detalle -->
+      <div class="razones">
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="0">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">01</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">01</span>
+            <span class="razon-titulo">Tu sonrisa</span>
+            <span class="razon-detalle">Ilumina hasta mis días más grises.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="70">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">02</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">02</span>
+            <span class="razon-titulo">Tu risa</span>
+            <span class="razon-detalle">Es mi sonido favorito del mundo.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="140">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">03</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">03</span>
+            <span class="razon-titulo">Tus abrazos</span>
+            <span class="razon-detalle">Son mi lugar seguro, mi casa.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="210">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">04</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">04</span>
+            <span class="razon-titulo">Tu forma de cuidar</span>
+            <span class="razon-detalle">Siempre notas lo que necesito.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="0">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">05</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">05</span>
+            <span class="razon-titulo">Tu fortaleza</span>
+            <span class="razon-detalle">Admiro cómo enfrentas todo.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="70">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">06</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">06</span>
+            <span class="razon-titulo">Tu ternura</span>
+            <span class="razon-detalle">Haces que todo sea más suave.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="140">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">07</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">07</span>
+            <span class="razon-titulo">Tus ocurrencias</span>
+            <span class="razon-detalle">Contigo lo cotidiano es aventura.</span>
+          </span>
+        </button>
+
+        <button class="razon revelar" type="button" aria-expanded="false" data-retraso="210">
+          <span class="razon-cara razon-frente">
+            <span class="razon-num">08</span>
+            <span class="razon-icono" aria-hidden="true"><svg>
+                <use href="#i-corazon" />
+              </svg></span>
+            <span class="razon-pista">Toca para ver</span>
+          </span>
+          <span class="razon-cara razon-reverso">
+            <span class="razon-num" aria-hidden="true">08</span>
+            <span class="razon-titulo">Todo lo que eres</span>
+            <span class="razon-detalle">Y todo lo que aún nos falta por vivir.</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ---------- PRÓXIMOS CAPÍTULOS (A FUTURO) ---------- -->
+    <section class="seccion futuro" id="futuro">
+      <header class="seccion-cabecera revelar">
+        <p class="sobretitulo">Lo que viene</p>
+        <h2 class="seccion-titulo">Nuestros próximos <em>capítulos</em></h2>
+        <p class="seccion-sub">Lo que quiero seguir construyendo contigo</p>
+      </header>
+
+      <!-- Edita, agrega o quita "futuro-item" con los planes que quieran vivir juntos -->
+      <ul class="futuro-lista">
+        <li class="futuro-item revelar" data-retraso="0">
+          <span class="futuro-num" aria-hidden="true">01</span>
+          <span class="futuro-icono" aria-hidden="true"><svg>
+              <use href="#i-viaje" />
+            </svg></span>
+          <h3 class="futuro-titulo">Más viajes juntos</h3>
+          <p class="futuro-texto">Seguir descubriendo lugares nuevos contigo, con la cámara lista y sin mirar el reloj.
+          </p>
+        </li>
+        <li class="futuro-item revelar" data-retraso="90">
+          <span class="futuro-num" aria-hidden="true">02</span>
+          <span class="futuro-icono" aria-hidden="true"><svg>
+              <use href="#i-hogar" />
+            </svg></span>
+          <h3 class="futuro-titulo">Un hogar propio</h3>
+          <p class="futuro-texto">Un espacio que sea nuestro, con tu lado de la cama y olor a café por las mañanas.</p>
+        </li>
+        <li class="futuro-item revelar" data-retraso="180">
+          <span class="futuro-num" aria-hidden="true">03</span>
+          <span class="futuro-icono" aria-hidden="true"><svg>
+              <use href="#i-negocio" />
+            </svg></span>
+          <h3 class="futuro-titulo">Nuestro propio negocio</h3>
+          <p class="futuro-texto">Construir juntos algo que lleve nuestro nombre y nos llene de orgullo.</p>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="pie">
+      <p class="pie-firma" data-firma>Jhonjairo</p>
+      <p class="pie-texto">Hecha con todo mi amor · <span id="anio">2026</span></p>
+    </footer>
+  </main>
+
+  <!-- ===================== VISOR DE FOTOS ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true"
+    inert>
+    <button class="lb-btn lb-cerrar" id="lbCerrar" type="button" aria-label="Cerrar">
+      <svg aria-hidden="true">
+        <use href="#i-cerrar" />
+      </svg>
+    </button>
+    <button class="lb-btn lb-nav lb-prev" id="lbPrev" type="button" aria-label="Foto anterior">
+      <svg aria-hidden="true">
+        <use href="#i-izq" />
+      </svg>
+    </button>
+    <figure class="lb-figura">
+      <img id="lbImg" src="" alt="">
+      <figcaption class="lb-pie" id="lbPie"></figcaption>
+    </figure>
+    <button class="lb-btn lb-nav lb-next" id="lbNext" type="button" aria-label="Foto siguiente">
+      <svg aria-hidden="true">
+        <use href="#i-der" />
+      </svg>
+    </button>
+    <p class="lb-contador" id="lbContador" aria-live="polite"></p>
+  </div>
+
+  <!-- ===================== EXTRAS ===================== -->
+  <button class="pista-musica" id="pistaMusica" type="button">
+    <svg aria-hidden="true">
+      <use href="#i-nota" />
+    </svg> Toca para activar la música
+  </button>
+  <div class="confeti" id="confeti" aria-hidden="true"></div>
+  <!-- Música de fondo: «Luna de Miel» — Elena Rose, Rawayana.
+     Para cambiarla, reemplaza assets/musica.mp3 (mismo nombre) y actualiza "cancion" en js/config.js -->
+  <audio id="musica" src="assets/musica.mp3" loop preload="auto"></audio>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

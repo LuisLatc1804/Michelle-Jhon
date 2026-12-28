@@ -1,0 +1,203 @@
+/* =====================================================================
+   TARJETA CON QR PARA IMPRIMIR · A6 (105 × 148 mm)
+   ===================================================================== */
+
+:root{
+  --crema: #f6eee3;
+  --crema-clara: #fbf6ee;
+  --terra: #c2603f;
+  --terra-osc: #a94b2e;
+  --cacao: #3f2a20;
+  --cacao-suave: #6b5446;
+  --arena: #ead7c0;
+}
+
+*, *::before, *::after{ box-sizing: border-box; }
+html, body{ margin: 0; padding: 0; }
+body{
+  min-height: 100vh;
+  font-family: 'Jost', system-ui, sans-serif;
+  color: var(--cacao);
+  background:
+    radial-gradient(800px 520px at 85% 0%, rgba(217, 142, 106, .22), transparent 62%),
+    radial-gradient(700px 600px at 5% 100%, rgba(234, 215, 192, .6), transparent 66%),
+    var(--crema);
+  -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.sprite{ position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* barra superior (solo pantalla) */
+.barra-qr{
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 18px 16px 6px;
+}
+.volver{
+  font: 500 .74rem/1.4 'Jost', sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--cacao-suave);
+  padding: 10px 4px;
+  white-space: nowrap;
+}
+.volver:hover{ color: var(--terra); }
+.btn-imprimir{
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 20px;
+  border: 1px solid var(--terra);
+  border-radius: 999px;
+  background: var(--terra);
+  color: #fff7ee;
+  font: 500 .74rem/1 'Jost', sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 10px 22px -12px rgba(169, 75, 46, .7);
+  transition: background .3s ease, transform .2s ease;
+}
+.btn-imprimir:hover{ background: var(--terra-osc); }
+.btn-imprimir:active{ transform: scale(.97); }
+.btn-imprimir svg{ width: 16px; height: 16px; }
+.ayuda{
+  max-width: 430px;
+  margin: 10px auto 22px;
+  padding: 0 20px;
+  text-align: center;
+  font: 400 .82rem/1.6 'Jost', sans-serif;
+  color: var(--cacao-suave);
+}
+.ayuda strong{ font-weight: 500; color: var(--cacao); }
+
+@media (max-width: 430px){
+  .barra-qr{ padding: 14px 14px 4px; gap: 8px; }
+  .volver{ font-size: .68rem; letter-spacing: .05em; padding: 10px 2px; }
+  .btn-imprimir{ padding: 11px 14px; font-size: .68rem; letter-spacing: .07em; gap: 6px; }
+}
+
+/* escenario: centra y escala la tarjeta en pantallas pequeñas */
+.escenario{
+  display: flex; justify-content: center;
+  padding: 0 12px 44px;
+}
+.tarjeta{
+  position: relative;
+  flex: none;
+  width: 105mm;
+  height: 148mm;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  padding: 13mm 10mm 10mm;
+  text-align: center;
+  overflow: hidden;
+  border-radius: 3.2mm;
+  background:
+    radial-gradient(90% 55% at 50% 0%, #fffdf8 0%, #fbf3e7 62%, #f4e7d6 100%);
+  box-shadow: 0 30px 70px -30px rgba(90, 55, 35, .5), 0 6px 16px -8px rgba(90, 55, 35, .18);
+  transform-origin: top center;
+  transform: scale(var(--escala, 1));
+}
+/* marco con doble línea */
+.marco{
+  position: absolute; inset: 4.5mm;
+  border-radius: 2mm;
+  border: 1px solid rgba(194, 96, 63, .45);
+  pointer-events: none;
+}
+.marco::before{
+  content: "";
+  position: absolute; inset: 1.6mm;
+  border-radius: 1.4mm;
+  border: 1px dashed rgba(194, 96, 63, .35);
+}
+
+.t-sobre{
+  margin: 0;
+  font: 500 7.2pt/1.4 'Jost', sans-serif;
+  letter-spacing: .34em;
+  text-indent: .34em;
+  text-transform: uppercase;
+  color: var(--terra);
+}
+.t-para{
+  margin: 1.8mm 0 0;
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  font-size: 27pt;
+  line-height: 1.05;
+  color: var(--terra);
+}
+
+.t-marco{
+  margin-top: 4.4mm;
+  padding: 2.4mm;
+  border-radius: 2.6mm;
+  background: #fffdf8;
+  border: 1px solid rgba(63, 42, 32, .12);
+  box-shadow: 0 3mm 7mm -3.5mm rgba(74, 46, 34, .38);
+}
+.t-marco img{ display: block; width: 46mm; height: 46mm; }
+
+.t-texto{
+  margin: 4mm auto 0;
+  max-width: 74mm;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic; font-weight: 600;
+  font-size: 11.6pt;
+  line-height: 1.32;
+  color: var(--cacao-suave);
+}
+.t-url{
+  margin: 1.6mm 0 0;
+  font: 500 6.6pt/1.4 'Jost', sans-serif;
+  letter-spacing: .08em;
+  color: var(--terra);
+  word-break: break-all;
+}
+
+.t-adorno{
+  display: flex; align-items: center; justify-content: center; gap: 2.6mm;
+  margin-top: 3.4mm;
+  color: var(--terra);
+}
+.t-adorno span{ width: 12mm; height: .3mm; background: linear-gradient(90deg, transparent, currentColor); }
+.t-adorno span:last-child{ transform: scaleX(-1); }
+.t-adorno svg{ width: 3mm; height: 3mm; }
+
+.t-firma{
+  margin: auto 0 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic; font-weight: 600;
+  font-size: 10.5pt;
+  color: var(--cacao-suave);
+}
+.t-firma span{
+  display: block;
+  margin-top: .6mm;
+  font-family: 'Great Vibes', cursive;
+  font-style: normal;
+  font-size: 20pt;
+  line-height: 1.1;
+  color: var(--terra);
+}
+
+/* ---------------------------------------------------------------------
+   IMPRESIÓN: A6 vertical, sin márgenes
+   --------------------------------------------------------------------- */
+@media print{
+  @page{ size: 105mm 148mm; margin: 0; }
+  html, body{ width: 105mm; height: 148mm; background: #fbf3e7 !important; }
+  .barra-qr, .ayuda{ display: none !important; }
+  .escenario{ display: block; padding: 0; }
+  .tarjeta{
+    transform: none !important;
+    width: 105mm; height: 148mm;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}

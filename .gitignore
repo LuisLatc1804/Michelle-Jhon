@@ -1,0 +1,4 @@
+# Archivos temporales de desarrollo / respaldos
+.tmp/
+assets/fotos/_respaldo/
+*.log
