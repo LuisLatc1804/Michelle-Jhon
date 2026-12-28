@@ -2,8 +2,9 @@
 
 Carta web con sobre que se abre, pastel para soplar las velas, carta, galería
 de fotos, línea del tiempo, tarjetas de «razones», próximos capítulos (a
-futuro) y música de fondo. Estilo cálido minimal (crema y terracota), pensada
-primero para celular. Hecha para Michelle.
+futuro), cupón de regalo («Válido para una escapada») y música de fondo. Estilo
+cálido minimal (crema y terracota), pensada primero para celular. Hecha para
+Michelle.
 
 La tarjeta con el código QR va **aparte**, como imagen **`tarjeta-qr.jpg`**
 (alta resolución, lista para compartir o imprimir), y ya no aparece dentro de
@@ -194,6 +195,21 @@ negocio**. Cada uno es un `<li class="futuro-item">` con su número, icono
 (`#i-viaje`, `#i-hogar`, `#i-negocio`), título y texto: edítalos, agrega o
 quita items libremente (en celular se apilan y en escritorio van en 3 columnas).
 Los iconos están en el bloque de símbolos SVG al inicio de `index.html`.
+
+### 3.9 Cupón de regalo → `index.html`, `css/estilos.css`, `js/app.js`
+
+Después de los próximos capítulos está la sección `CUPÓN DE REGALO`: un
+ticket con talón («Escapada para dos») cuyo título es **«Válido para una
+escapada»**, con los datos «Para: Michelle», «De parte de: Jhonjairo» y
+«Válido hasta: Siempre».
+
+- Al tocar **«Canjear cupón»** se estampa «¡Canjeado!» sobre el ticket, cae
+  confeti y aparece el mensaje «¡Cupón canjeado! Ahora solo falta que elijas
+  el destino.». Si se vuelve a tocar, se deshace (por si quieres probarlo).
+- Para cambiar textos o datos: edita el bloque `<!-- ---------- CUPÓN DE REGALO ---------- -->`
+  en `index.html` (título, descripción y `<dl class="cupon-datos">`).
+- Estilos: sección `.cupon` en `css/estilos.css`. Lógica: sección «CUPÓN DE
+  REGALO» en `js/app.js`.
 
 ---
 

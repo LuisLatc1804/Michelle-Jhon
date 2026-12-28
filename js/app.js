@@ -325,6 +325,33 @@
   }
 
   /* ------------------------------------------------------------------
+     CUPÓN DE REGALO: canjear / deshacer
+     ------------------------------------------------------------------ */
+  var cuponTicket = $('#cuponTicket');
+  var btnCupon = $('#btnCupon');
+  var cuponAviso = $('#cuponAviso');
+  var cuponCanjeado = false;
+
+  function pintarCupon() {
+    if (!cuponTicket || !btnCupon) return;
+    cuponTicket.classList.toggle('canjeado', cuponCanjeado);
+    btnCupon.setAttribute('aria-pressed', cuponCanjeado ? 'true' : 'false');
+    btnCupon.textContent = cuponCanjeado ? 'Cupón canjeado ✓' : 'Canjear cupón';
+    if (cuponAviso) {
+      cuponAviso.textContent = cuponCanjeado ? '¡Cupón canjeado! Ahora solo falta que elijas el destino.' : '';
+      cuponAviso.classList.toggle('visible', cuponCanjeado);
+    }
+  }
+
+  if (btnCupon) {
+    btnCupon.addEventListener('click', function () {
+      cuponCanjeado = !cuponCanjeado;
+      pintarCupon();
+      if (cuponCanjeado && !QUIETO && !reduce) lanzarConfeti();
+    });
+  }
+
+  /* ------------------------------------------------------------------
      APARICIÓN AL DESPLAZAR (reveal)
      ------------------------------------------------------------------ */
   var revelables = $$('.revelar');

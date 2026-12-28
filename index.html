@@ -279,18 +279,18 @@
       <ol class="linea">
         <li class="linea-item revelar">
           <span class="linea-punto" aria-hidden="true">01</span>
-          <h3 class="linea-titulo">El día en que te conocí</h3>
-          <p class="linea-texto">Sin saberlo, ese día empezó lo mejor que me ha pasado.</p>
+          <h3 class="linea-titulo">El día que me dijiste que sí</h3>
+          <p class="linea-texto">Y así comenzó esta maravillosa historia.</p>
         </li>
         <li class="linea-item revelar" data-retraso="80">
           <span class="linea-punto" aria-hidden="true">02</span>
-          <h3 class="linea-titulo">Nuestra primera cita</h3>
-          <p class="linea-texto">Las horas pasaron volando y ya quería volver a verte.</p>
+          <h3 class="linea-titulo">Nuestro primer viaje</h3>
+          <p class="linea-texto">No quería que regresáramos.</p>
         </li>
         <li class="linea-item revelar" data-retraso="80">
           <span class="linea-punto" aria-hidden="true">03</span>
-          <h3 class="linea-titulo">El primer «te amo»</h3>
-          <p class="linea-texto">Lo dije bajito, pero lo sentía enorme.</p>
+          <h3 class="linea-titulo">El primer «Te amo»</h3>
+          <p class="linea-texto">Me salió del corazón y, aunque luego me dio miedo, fue el te amo más sincero que he dicho.</p>
         </li>
         <li class="linea-item revelar" data-retraso="80">
           <span class="linea-punto" aria-hidden="true">04</span>
@@ -475,6 +475,55 @@
           <p class="futuro-texto">Construir juntos algo que lleve nuestro nombre y nos llene de orgullo.</p>
         </li>
       </ul>
+    </section>
+
+    <!-- ---------- CUPÓN DE REGALO ---------- -->
+    <section class="seccion cupon" id="cupon">
+      <header class="seccion-cabecera revelar">
+        <p class="sobretitulo">Un regalito extra</p>
+        <h2 class="seccion-titulo">Un plan <em>pendiente</em></h2>
+        <p class="seccion-sub">Cuando tú digas, nos vamos.</p>
+      </header>
+
+      <!-- Cupón: edita el título, la descripción y los datos; se canjea con el botón -->
+      <div class="cupon-caja revelar">
+        <article class="cupon-ticket" id="cuponTicket" aria-label="Cupón de regalo: válido para una escapada">
+          <div class="cupon-cuerpo">
+            <p class="cupon-etiqueta">Cupón de regalo</p>
+            <span class="cupon-icono" aria-hidden="true"><svg>
+                <use href="#i-viaje" />
+              </svg></span>
+            <h3 class="cupon-titulo">Válido para una <em>escapada</em></h3>
+            <p class="cupon-desc">Un viaje juntos, con el destino por elegir. Tú solo dime cuándo y hacemos las maletas.</p>
+            <dl class="cupon-datos">
+              <div>
+                <dt>Para</dt>
+                <dd>Michelle</dd>
+              </div>
+              <div>
+                <dt>De parte de</dt>
+                <dd>Jhonjairo</dd>
+              </div>
+              <div>
+                <dt>Válido hasta</dt>
+                <dd>Siempre</dd>
+              </div>
+            </dl>
+            <span class="cupon-sello" aria-hidden="true">¡Canjeado!</span>
+          </div>
+          <div class="cupon-talon" aria-hidden="true">
+            <svg>
+              <use href="#i-corazon" />
+            </svg>
+            <span class="cupon-talon-texto">Escapada para dos</span>
+          </div>
+        </article>
+
+        <div class="cupon-acciones">
+          <button class="btn-cupon" id="btnCupon" type="button" aria-pressed="false">Canjear cupón</button>
+          <p class="cupon-aviso" id="cuponAviso" role="status" aria-live="polite"></p>
+        </div>
+      </div>
     </section>
 
     <footer class="pie">
