@@ -9,8 +9,9 @@ La tarjeta con el código QR va **aparte**, como imagen **`tarjeta-qr.jpg`**
 (alta resolución, lista para compartir o imprimir), y ya no aparece dentro de
 la página de la carta.
 
-**Publicada en:** https://luislatc1804.github.io/Michelle-Jhon/ ·
-**Repositorio:** https://github.com/LuisLatc1804/Michelle-Jhon
+**Publicada en:** https://michelle-and-jhon.luist140503.workers.dev ·
+**Repositorio:** https://github.com/LuisLatc1804/Michelle-Jhon ·
+**GitHub Pages:** https://luislatc1804.github.io/Michelle-Jhon/
 
 ---
 
@@ -73,7 +74,7 @@ Atajos útiles para probar:
 window.CARTA_CONFIG = {
   nombre: "Michelle",    // "Para Michelle" (vacío = "Para ti")
   firma: "Jhonjairo",    // aparece en la carta, el pie y la tarjeta QR
-  urlPublica: "https://luislatc1804.github.io/Michelle-Jhon/",  // solo para el QR
+  urlPublica: "https://michelle-and-jhon.luist140503.workers.dev",  // solo para el QR
   cancion: "Luna de Miel — Elena Rose, Rawayana",
   volumen: 0.55          // 0 a 1
 };

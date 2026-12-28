@@ -16,7 +16,7 @@ window.CARTA_CONFIG = {
      de la tarjeta aparte, tarjeta-qr.jpg, y de qr.html).
      Cuando publiques, cámbialo por tu URL real y ejecuta:
          python3 tools/generar_tarjeta.py                                 */
-  urlPublica: "https://luislatc1804.github.io/Michelle-Jhon/",
+  urlPublica: "https://michelle-and-jhon.luist140503.workers.dev",
 
   /* Canción de fondo (solo es el nombre que se muestra al pasar el cursor
      sobre el botón de música). El archivo está en assets/musica.mp3. */
